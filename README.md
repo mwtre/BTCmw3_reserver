@@ -9,9 +9,9 @@ A modern, responsive dashboard for tracking and managing a Bitcoin reserve pool 
 - 🎨 **Dark/Light Mode** - Toggle between themes with persistent preferences
 - 💼 **Multi-Company Pool Management** - Track allocations across companies
 - 📅 **Acquisition Timeline** - View historical BTC purchases
-- 🎯 **Projection Calculator** - Simulate future pool values
+- 🎯 **Projection Calculator** - Simulate future pool values from $70k to $1M BTC
 - 🏛️ **Governance Panel** - Track and vote on proposals
-- 🧮 **Demo Simulator** - Interactive investment calculator
+- 🧮 **Pool Participation Simulator** - Interactive investment calculator with staking projections
 
 ## Tech Stack
 
@@ -46,6 +46,19 @@ npm run preview
 ```
 
 The app will be available at `http://localhost:4000`
+
+## GitHub Pages Deployment
+
+This project is configured for GitHub Pages deployment. The dashboard is automatically deployed when you push to the `main` branch.
+
+**Live URL:** https://mwtre.github.io/BTCmw3_reserver/
+
+### Manual Deployment Steps
+
+1. Go to your repository settings on GitHub
+2. Navigate to "Pages" in the left sidebar
+3. Under "Source", select "GitHub Actions"
+4. The workflow will automatically deploy on every push to `main`
 
 ## Project Structure
 
@@ -93,6 +106,12 @@ VITE_API_KEY=your_api_key_here
 - Graceful error messages
 - Automatic error recovery
 
+### Pool Participation Simulator
+- Interactive deposit calculator
+- Shows projections from $70k to $1M BTC prices
+- Real-time calculation of pool share, BTC exposure, and returns
+- Displays profit and multiple for each price scenario
+
 ## Development
 
 ### Adding New Components
@@ -117,11 +136,7 @@ npm run build
 # Output will be in dist/
 ```
 
-Deploy the `dist/` folder to any static hosting service:
-- Vercel
-- Netlify
-- GitHub Pages
-- AWS S3 + CloudFront
+The GitHub Actions workflow automatically builds and deploys to GitHub Pages on every push to `main`.
 
 ## License
 
